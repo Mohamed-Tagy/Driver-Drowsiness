@@ -25,7 +25,7 @@ tracker in `face_tracker.py`; evaluate it with `--detector tracker`.
   - `normal`: room lighting, no glasses (required);
   - `glasses`: clear glasses (if available);
   - `dim_light`: room lights dimmed (optional).
-- **Consent:** get written consent to record. Do not publish identifiable video without it. The scores do not need the video to be shared.
+- **Consent:** for a new study, get written consent to record. Do not publish identifiable video without it. The scores do not need the video to be shared. *For the paper's six sessions, the participants were authors of the paper and agreed verbally to be recorded; consent was not documented in writing.*
 - **Hardware:** use the webcam, laptop and GPU from the prototype description, at 1280×720, sitting at a normal driving-to-screen distance (about 60–80 cm).
 
 ## 2. Recording
