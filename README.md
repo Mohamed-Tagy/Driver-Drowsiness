@@ -23,7 +23,8 @@ Uno LED/buzzer module).
   five-fold cross-validation). Full table in [Key results](#key-results).
 - **End to end:** on scripted video, all 60 posed eye closures raised a Warning
   (median 0.27 s), and every closure of 1.5 s or longer triggered the Arduino
-  alarm.
+  module's Critical alarm. The module's response was emulated from the logged
+  PC states with the released firmware logic, not measured on the hardware.
 - **Speed:** 22 ms per 1280×720 frame (median, RTX 3050 Ti); the recorded live
   sessions ran at 27–29 FPS. The demo falls back to the CPU when no CUDA GPU is
   present.
@@ -204,7 +205,8 @@ See `code/subject_disjoint/README.md` for details. Add
 ## Known gaps
 
 - The script that produced the Experiment 3 log (fused AdamW, BF16, cosine
-  schedule) was not preserved; its settings are recorded in the log. The
+  schedule) was not preserved. Its log records the data and optimization
+  settings but not the online augmentation that was applied. The
   subject-disjoint evaluation uses a new script,
   `code/subject_disjoint/train_subject_disjoint.py`, validated by a control
   run on the original split (99.19% vs 99.21% for Experiment 2).
